@@ -7,7 +7,7 @@ int main() {
 
     vector<int> v(n + 1), pre(n + 1, 0);
     for (int i = 1; i <= n; i++) {
-        cin >> v[i];
+        cin >> v[i]; //// Each element is 0 or 1 if we have to find how many ones in range
     }
 
     // Build prefix sum array in O(n)
